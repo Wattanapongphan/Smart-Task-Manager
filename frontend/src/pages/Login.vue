@@ -25,6 +25,13 @@ const handleLogin = async () => {
             <button @click="handleLogin" class="w-full bg-blue-500 text-white p-2 rounded hover:bg-blue-600">
                 Login
             </button>
+
+            <p class="text-center mt-4 text-sm">
+                ยังไม่มีบัญชี? 
+                <router-link to="/register" class="text-blue-500 hover:text-blue-700 font-medium">
+                    สมัครสมาชิก
+                </router-link>
+            </p>
         </div>
     </div>
 </template>

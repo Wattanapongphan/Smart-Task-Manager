@@ -28,6 +28,11 @@ export const useAuthStore = defineStore("auth", {
   }),
 
   actions: {
+    async register(name: string, email: string, password: string) {
+      const res = await api.post("/auth/register", { name, email, password });
+      return res.data;
+    },
+
     async login(email: string, password: string) {
       const res = await api.post("/auth/login", { email, password });
       this.token = res.data.token;
